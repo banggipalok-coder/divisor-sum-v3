@@ -1,0 +1,37 @@
+{
+ "suite128_correct": true,
+ "robustness_correct": true,
+ "edge_correct": true,
+ "trials": [
+  {
+   "trial": 1,
+   "cpu_s": 0.362,
+   "wall_s": 0.3626
+  },
+  {
+   "trial": 2,
+   "cpu_s": 0.3597,
+   "wall_s": 0.3653
+  },
+  {
+   "trial": 3,
+   "cpu_s": 0.363,
+   "wall_s": 0.3635
+  },
+  {
+   "trial": 4,
+   "cpu_s": 0.3602,
+   "wall_s": 0.3608
+  },
+  {
+   "trial": 5,
+   "cpu_s": 0.3598,
+   "wall_s": 0.3603
+  }
+ ],
+ "best_cpu_s": 0.3597,
+ "target_s": 0.32,
+ "target_met": false,
+ "python": "3.12.3",
+ "method": "taskset -c 0, child rusage user+system, best of 5"
+}
